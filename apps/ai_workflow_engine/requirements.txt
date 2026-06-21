@@ -58,7 +58,7 @@ requests==2.32.4
 torch==2.8.0
 transformers==5.3.0
 openai==1.6.1
-anthropic==0.8.1
+anthropic==0.111.0
 
 # Workflow orchestration
 celery==5.3.4
