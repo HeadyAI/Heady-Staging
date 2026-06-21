@@ -61,7 +61,7 @@ jobs:
             domain: docs.headysystems.com
             service: heady-site-headydocs
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Auth to GCP
         uses: google-github-actions/auth@v3
         with:
